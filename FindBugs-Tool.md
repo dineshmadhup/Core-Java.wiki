@@ -1,4 +1,4 @@
-# Title: How to use FindBugs tool with NetBeans IDE to find the defects in Java Code
+#How to use FindBugs tool with NetBeans IDE to find the defects in Java Code
 ### Author: Dinesh Madhup
 ### December 12, 2016
 
