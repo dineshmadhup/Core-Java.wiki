@@ -1,10 +1,6 @@
-&nbsp;
-<h2>Title: How to use QAPlug with IntelliJ IDEA Java IDE to ANALYZE Java Code</h2>
-<h4>Author: Dinesh Madhup</h4>
-<h4>December 17, 2016</h4>
-<br>
+# How to use QAPlug with IntelliJ IDEA Java IDE to ANALYZE Java Code
 
-<h3>QAPlug: </h3>
+<h2>QAPlug: </h2>
 <p>
 Dealing with QAPlug for Java code, We learn three tools together which is <b>checkstyle</b>, <b>FindBugs</b> and <b>PMD</b>.
 <b>Checkstyle:</b> Using this tool, your code is constantly inspected for coding standard deviations.
