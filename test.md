@@ -1,1 +1,0 @@
-![](https://github.com/paulc4/microservices-demo/blob/master/shopping-system.jpg)
